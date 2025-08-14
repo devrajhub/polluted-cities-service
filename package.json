@@ -1,0 +1,29 @@
+{
+  "name": "polluted-cities-service",
+  "version": "1.0.0",
+  "description": "Backend service to fetch most polluted cities by country, clean & enrich with Wikipedia descriptions.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "NODE_ENV=development nodemon src/index.js",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "express",
+    "node",
+    "wikipedia",
+    "pollution",
+    "api",
+    "recruitment-task"
+  ],
+  "author": "Devraj Yadav",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "node-cache": "^5.1.2",
+    "p-limit": "^5.0.0"
+  }
+}
